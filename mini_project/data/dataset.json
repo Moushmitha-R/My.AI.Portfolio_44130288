@@ -1,0 +1,1802 @@
+[
+  {
+    "txn_id": "TXN001",
+    "customer_id": "CUST_019",
+    "timestamp": "2026-12-08 16:17:42",
+    "amount": 29389.62,
+    "merchant_category": "Travel",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN002",
+    "customer_id": "CUST_006",
+    "timestamp": "2026-12-08 20:19:58",
+    "amount": 24564.08,
+    "merchant_category": "Online Retail",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN003",
+    "customer_id": "CUST_014",
+    "timestamp": "2026-12-07 00:38:20",
+    "amount": 1738.87,
+    "merchant_category": "Dining",
+    "city": "Bengaluru",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN004",
+    "customer_id": "CUST_001",
+    "timestamp": "2026-12-10 13:42:40",
+    "amount": 267.11,
+    "merchant_category": "Grocery",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN005",
+    "customer_id": "CUST_019",
+    "timestamp": "2026-12-08 20:10:56",
+    "amount": 1671.43,
+    "merchant_category": "Travel",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN006",
+    "customer_id": "CUST_001",
+    "timestamp": "2026-12-07 13:11:22",
+    "amount": 1396.75,
+    "merchant_category": "Dining",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN007",
+    "customer_id": "CUST_015",
+    "timestamp": "2026-12-12 15:43:10",
+    "amount": 1881.84,
+    "merchant_category": "Online Retail",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN008",
+    "customer_id": "CUST_013",
+    "timestamp": "2026-12-12 02:38:04",
+    "amount": 370.3,
+    "merchant_category": "Fuel",
+    "city": "Delhi",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN009",
+    "customer_id": "CUST_018",
+    "timestamp": "2026-12-09 11:47:34",
+    "amount": 1849.15,
+    "merchant_category": "Pharmacy",
+    "city": "Bengaluru",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN010",
+    "customer_id": "CUST_023",
+    "timestamp": "2026-12-09 04:56:31",
+    "amount": 1451.3,
+    "merchant_category": "Grocery",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN011",
+    "customer_id": "CUST_017",
+    "timestamp": "2026-12-12 12:18:07",
+    "amount": 42607.2,
+    "merchant_category": "Online Retail",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN012",
+    "customer_id": "CUST_007",
+    "timestamp": "2026-12-09 16:05:43",
+    "amount": 932.18,
+    "merchant_category": "Pharmacy",
+    "city": "Hyderabad",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN013",
+    "customer_id": "CUST_013",
+    "timestamp": "2026-12-07 11:54:50",
+    "amount": 1079.45,
+    "merchant_category": "Pharmacy",
+    "city": "Bengaluru",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN014",
+    "customer_id": "CUST_024",
+    "timestamp": "2026-12-07 04:23:22",
+    "amount": 736.03,
+    "merchant_category": "Online Retail",
+    "city": "Chennai",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN015",
+    "customer_id": "CUST_002",
+    "timestamp": "2026-12-12 19:38:14",
+    "amount": 791.75,
+    "merchant_category": "Grocery",
+    "city": "Hyderabad",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN016",
+    "customer_id": "CUST_022",
+    "timestamp": "2026-12-08 15:29:22",
+    "amount": 1982.11,
+    "merchant_category": "Pharmacy",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN017",
+    "customer_id": "CUST_005",
+    "timestamp": "2026-12-11 19:01:40",
+    "amount": 723.11,
+    "merchant_category": "Pharmacy",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN018",
+    "customer_id": "CUST_003",
+    "timestamp": "2026-12-11 15:45:50",
+    "amount": 2465.84,
+    "merchant_category": "Online Retail",
+    "city": "Pune",
+    "home_city": "Pune"
+  },
+  {
+    "txn_id": "TXN019",
+    "customer_id": "CUST_019",
+    "timestamp": "2026-12-08 03:26:57",
+    "amount": 2066.91,
+    "merchant_category": "Electronics",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN020",
+    "customer_id": "CUST_006",
+    "timestamp": "2026-12-11 14:30:20",
+    "amount": 2437.08,
+    "merchant_category": "Online Retail",
+    "city": "Bengaluru",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN021",
+    "customer_id": "CUST_020",
+    "timestamp": "2026-12-09 13:25:16",
+    "amount": 784.6,
+    "merchant_category": "Fuel",
+    "city": "Hyderabad",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN022",
+    "customer_id": "CUST_010",
+    "timestamp": "2026-12-10 10:41:08",
+    "amount": 22929.72,
+    "merchant_category": "Pharmacy",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN023",
+    "customer_id": "CUST_002",
+    "timestamp": "2026-12-07 03:01:24",
+    "amount": 500.91,
+    "merchant_category": "Pharmacy",
+    "city": "Hyderabad",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN024",
+    "customer_id": "CUST_008",
+    "timestamp": "2026-12-09 10:48:36",
+    "amount": 2181.66,
+    "merchant_category": "Dining",
+    "city": "Hyderabad",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN025",
+    "customer_id": "CUST_005",
+    "timestamp": "2026-12-12 13:49:11",
+    "amount": 1463.66,
+    "merchant_category": "Fuel",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN026",
+    "customer_id": "CUST_025",
+    "timestamp": "2026-12-09 19:07:45",
+    "amount": 536.06,
+    "merchant_category": "Online Retail",
+    "city": "Pune",
+    "home_city": "Pune"
+  },
+  {
+    "txn_id": "TXN027",
+    "customer_id": "CUST_015",
+    "timestamp": "2026-12-10 09:34:45",
+    "amount": 1278.3,
+    "merchant_category": "Grocery",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN028",
+    "customer_id": "CUST_007",
+    "timestamp": "2026-12-09 20:54:15",
+    "amount": 1650.28,
+    "merchant_category": "Dining",
+    "city": "Hyderabad",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN029",
+    "customer_id": "CUST_013",
+    "timestamp": "2026-12-12 10:11:33",
+    "amount": 2420.29,
+    "merchant_category": "Electronics",
+    "city": "Bengaluru",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN030",
+    "customer_id": "CUST_003",
+    "timestamp": "2026-12-11 11:30:22",
+    "amount": 714.51,
+    "merchant_category": "Online Retail",
+    "city": "Chennai",
+    "home_city": "Pune"
+  },
+  {
+    "txn_id": "TXN031",
+    "customer_id": "CUST_008",
+    "timestamp": "2026-12-11 12:02:21",
+    "amount": 590.13,
+    "merchant_category": "Grocery",
+    "city": "Hyderabad",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN032",
+    "customer_id": "CUST_024",
+    "timestamp": "2026-12-07 20:47:29",
+    "amount": 1734.85,
+    "merchant_category": "Dining",
+    "city": "Pune",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN033",
+    "customer_id": "CUST_022",
+    "timestamp": "2026-12-11 19:59:25",
+    "amount": 43986.44,
+    "merchant_category": "Travel",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN034",
+    "customer_id": "CUST_016",
+    "timestamp": "2026-12-12 14:13:44",
+    "amount": 1235.48,
+    "merchant_category": "Travel",
+    "city": "Pune",
+    "home_city": "Pune"
+  },
+  {
+    "txn_id": "TXN035",
+    "customer_id": "CUST_012",
+    "timestamp": "2026-12-12 13:48:27",
+    "amount": 495.03,
+    "merchant_category": "Grocery",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN036",
+    "customer_id": "CUST_022",
+    "timestamp": "2026-12-09 12:15:06",
+    "amount": 2227.54,
+    "merchant_category": "Electronics",
+    "city": "Pune",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN037",
+    "customer_id": "CUST_017",
+    "timestamp": "2026-12-12 17:29:07",
+    "amount": 1598.06,
+    "merchant_category": "Grocery",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN038",
+    "customer_id": "CUST_007",
+    "timestamp": "2026-12-10 02:23:10",
+    "amount": 1798.83,
+    "merchant_category": "Fuel",
+    "city": "Hyderabad",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN039",
+    "customer_id": "CUST_011",
+    "timestamp": "2026-12-09 15:46:22",
+    "amount": 749.45,
+    "merchant_category": "Grocery",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN040",
+    "customer_id": "CUST_022",
+    "timestamp": "2026-12-07 10:09:26",
+    "amount": 1088.97,
+    "merchant_category": "Dining",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN041",
+    "customer_id": "CUST_006",
+    "timestamp": "2026-12-09 20:28:40",
+    "amount": 32074.3,
+    "merchant_category": "Fuel",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN042",
+    "customer_id": "CUST_013",
+    "timestamp": "2026-12-12 11:01:39",
+    "amount": 285.89,
+    "merchant_category": "Grocery",
+    "city": "Mumbai",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN043",
+    "customer_id": "CUST_025",
+    "timestamp": "2026-12-09 03:02:30",
+    "amount": 2027.11,
+    "merchant_category": "Electronics",
+    "city": "Chennai",
+    "home_city": "Pune"
+  },
+  {
+    "txn_id": "TXN044",
+    "customer_id": "CUST_024",
+    "timestamp": "2026-12-11 17:12:10",
+    "amount": 2227.54,
+    "merchant_category": "Dining",
+    "city": "Hyderabad",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN045",
+    "customer_id": "CUST_021",
+    "timestamp": "2026-12-12 08:03:27",
+    "amount": 1308.52,
+    "merchant_category": "Fuel",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN046",
+    "customer_id": "CUST_001",
+    "timestamp": "2026-12-12 22:41:08",
+    "amount": 1132.53,
+    "merchant_category": "Electronics",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN047",
+    "customer_id": "CUST_010",
+    "timestamp": "2026-12-10 04:52:16",
+    "amount": 2073.53,
+    "merchant_category": "Online Retail",
+    "city": "Pune",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN048",
+    "customer_id": "CUST_006",
+    "timestamp": "2026-12-09 13:18:40",
+    "amount": 1367.76,
+    "merchant_category": "Grocery",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN049",
+    "customer_id": "CUST_012",
+    "timestamp": "2026-12-12 15:17:03",
+    "amount": 1531.29,
+    "merchant_category": "Grocery",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN050",
+    "customer_id": "CUST_023",
+    "timestamp": "2026-12-08 14:27:48",
+    "amount": 1086.46,
+    "merchant_category": "Grocery",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN051",
+    "customer_id": "CUST_003",
+    "timestamp": "2026-12-12 13:02:30",
+    "amount": 812.48,
+    "merchant_category": "Dining",
+    "city": "Pune",
+    "home_city": "Pune"
+  },
+  {
+    "txn_id": "TXN052",
+    "customer_id": "CUST_018",
+    "timestamp": "2026-12-07 20:10:50",
+    "amount": 883.89,
+    "merchant_category": "Pharmacy",
+    "city": "Bengaluru",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN053",
+    "customer_id": "CUST_019",
+    "timestamp": "2026-12-08 03:23:07",
+    "amount": 1359.25,
+    "merchant_category": "Electronics",
+    "city": "Chennai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN054",
+    "customer_id": "CUST_002",
+    "timestamp": "2026-12-12 21:42:35",
+    "amount": 1492.3,
+    "merchant_category": "Pharmacy",
+    "city": "Hyderabad",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN055",
+    "customer_id": "CUST_018",
+    "timestamp": "2026-12-11 16:51:57",
+    "amount": 1116.93,
+    "merchant_category": "Travel",
+    "city": "Bengaluru",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN056",
+    "customer_id": "CUST_014",
+    "timestamp": "2026-12-07 11:06:16",
+    "amount": 2436.88,
+    "merchant_category": "Travel",
+    "city": "Bengaluru",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN057",
+    "customer_id": "CUST_011",
+    "timestamp": "2026-12-10 22:16:18",
+    "amount": 803.18,
+    "merchant_category": "Pharmacy",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN058",
+    "customer_id": "CUST_015",
+    "timestamp": "2026-12-12 20:08:09",
+    "amount": 1224.93,
+    "merchant_category": "Electronics",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN059",
+    "customer_id": "CUST_013",
+    "timestamp": "2026-12-07 11:43:27",
+    "amount": 1757.04,
+    "merchant_category": "Electronics",
+    "city": "Bengaluru",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN060",
+    "customer_id": "CUST_001",
+    "timestamp": "2026-12-11 01:33:36",
+    "amount": 1583.11,
+    "merchant_category": "Fuel",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN061",
+    "customer_id": "CUST_004",
+    "timestamp": "2026-12-08 12:36:55",
+    "amount": 1014.79,
+    "merchant_category": "Travel",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN062",
+    "customer_id": "CUST_022",
+    "timestamp": "2026-12-09 20:40:15",
+    "amount": 446.2,
+    "merchant_category": "Fuel",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN063",
+    "customer_id": "CUST_008",
+    "timestamp": "2026-12-12 03:13:05",
+    "amount": 536.57,
+    "merchant_category": "Grocery",
+    "city": "Hyderabad",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN064",
+    "customer_id": "CUST_025",
+    "timestamp": "2026-12-07 13:44:40",
+    "amount": 25381.14,
+    "merchant_category": "Electronics",
+    "city": "Pune",
+    "home_city": "Pune"
+  },
+  {
+    "txn_id": "TXN065",
+    "customer_id": "CUST_021",
+    "timestamp": "2026-12-11 00:54:16",
+    "amount": 1449.07,
+    "merchant_category": "Pharmacy",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN066",
+    "customer_id": "CUST_015",
+    "timestamp": "2026-12-07 08:46:05",
+    "amount": 1383.63,
+    "merchant_category": "Pharmacy",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN067",
+    "customer_id": "CUST_025",
+    "timestamp": "2026-12-10 21:54:53",
+    "amount": 35091.42,
+    "merchant_category": "Travel",
+    "city": "Pune",
+    "home_city": "Pune"
+  },
+  {
+    "txn_id": "TXN068",
+    "customer_id": "CUST_018",
+    "timestamp": "2026-12-09 12:10:38",
+    "amount": 723.4,
+    "merchant_category": "Grocery",
+    "city": "Bengaluru",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN069",
+    "customer_id": "CUST_018",
+    "timestamp": "2026-12-07 15:25:00",
+    "amount": 1676.16,
+    "merchant_category": "Fuel",
+    "city": "Bengaluru",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN070",
+    "customer_id": "CUST_006",
+    "timestamp": "2026-12-11 12:33:40",
+    "amount": 30001.84,
+    "merchant_category": "Pharmacy",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN071",
+    "customer_id": "CUST_017",
+    "timestamp": "2026-12-12 14:28:06",
+    "amount": 1645.24,
+    "merchant_category": "Grocery",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN072",
+    "customer_id": "CUST_009",
+    "timestamp": "2026-12-12 22:31:59",
+    "amount": 2124.12,
+    "merchant_category": "Fuel",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN073",
+    "customer_id": "CUST_015",
+    "timestamp": "2026-12-10 17:20:03",
+    "amount": 2209.85,
+    "merchant_category": "Electronics",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN074",
+    "customer_id": "CUST_018",
+    "timestamp": "2026-12-12 11:05:52",
+    "amount": 1986.14,
+    "merchant_category": "Online Retail",
+    "city": "Bengaluru",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN075",
+    "customer_id": "CUST_020",
+    "timestamp": "2026-12-08 14:28:35",
+    "amount": 1899.1,
+    "merchant_category": "Pharmacy",
+    "city": "Bengaluru",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN076",
+    "customer_id": "CUST_006",
+    "timestamp": "2026-12-10 19:27:50",
+    "amount": 2131.06,
+    "merchant_category": "Online Retail",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN077",
+    "customer_id": "CUST_006",
+    "timestamp": "2026-12-08 22:02:14",
+    "amount": 2196.71,
+    "merchant_category": "Pharmacy",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN078",
+    "customer_id": "CUST_022",
+    "timestamp": "2026-12-10 01:47:03",
+    "amount": 1157.34,
+    "merchant_category": "Electronics",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN079",
+    "customer_id": "CUST_010",
+    "timestamp": "2026-12-10 14:50:48",
+    "amount": 1335.71,
+    "merchant_category": "Pharmacy",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN080",
+    "customer_id": "CUST_009",
+    "timestamp": "2026-12-07 22:37:17",
+    "amount": 2228.77,
+    "merchant_category": "Fuel",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN081",
+    "customer_id": "CUST_004",
+    "timestamp": "2026-12-09 19:24:06",
+    "amount": 2230.41,
+    "merchant_category": "Travel",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN082",
+    "customer_id": "CUST_007",
+    "timestamp": "2026-12-12 16:51:57",
+    "amount": 1386.33,
+    "merchant_category": "Dining",
+    "city": "Chennai",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN083",
+    "customer_id": "CUST_012",
+    "timestamp": "2026-12-09 14:40:02",
+    "amount": 1958.7,
+    "merchant_category": "Online Retail",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN084",
+    "customer_id": "CUST_002",
+    "timestamp": "2026-12-10 03:29:18",
+    "amount": 394.64,
+    "merchant_category": "Fuel",
+    "city": "Hyderabad",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN085",
+    "customer_id": "CUST_015",
+    "timestamp": "2026-12-11 01:29:36",
+    "amount": 435.89,
+    "merchant_category": "Dining",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN086",
+    "customer_id": "CUST_010",
+    "timestamp": "2026-12-07 13:20:19",
+    "amount": 1508.89,
+    "merchant_category": "Online Retail",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN087",
+    "customer_id": "CUST_001",
+    "timestamp": "2026-12-08 00:21:53",
+    "amount": 1004.3,
+    "merchant_category": "Travel",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN088",
+    "customer_id": "CUST_011",
+    "timestamp": "2026-12-12 17:45:00",
+    "amount": 767.1,
+    "merchant_category": "Dining",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN089",
+    "customer_id": "CUST_013",
+    "timestamp": "2026-12-12 03:29:21",
+    "amount": 817.42,
+    "merchant_category": "Grocery",
+    "city": "Delhi",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN090",
+    "customer_id": "CUST_024",
+    "timestamp": "2026-12-12 18:52:36",
+    "amount": 849.94,
+    "merchant_category": "Pharmacy",
+    "city": "Hyderabad",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN091",
+    "customer_id": "CUST_002",
+    "timestamp": "2026-12-07 10:02:58",
+    "amount": 23818.24,
+    "merchant_category": "Online Retail",
+    "city": "Hyderabad",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN092",
+    "customer_id": "CUST_013",
+    "timestamp": "2026-12-09 20:52:59",
+    "amount": 772.52,
+    "merchant_category": "Online Retail",
+    "city": "Bengaluru",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN093",
+    "customer_id": "CUST_016",
+    "timestamp": "2026-12-11 14:56:58",
+    "amount": 38145.62,
+    "merchant_category": "Grocery",
+    "city": "Pune",
+    "home_city": "Pune"
+  },
+  {
+    "txn_id": "TXN094",
+    "customer_id": "CUST_015",
+    "timestamp": "2026-12-07 22:40:44",
+    "amount": 1593.39,
+    "merchant_category": "Pharmacy",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN095",
+    "customer_id": "CUST_008",
+    "timestamp": "2026-12-10 16:52:39",
+    "amount": 1927.25,
+    "merchant_category": "Travel",
+    "city": "Hyderabad",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN096",
+    "customer_id": "CUST_009",
+    "timestamp": "2026-12-10 10:06:49",
+    "amount": 1599.78,
+    "merchant_category": "Dining",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN097",
+    "customer_id": "CUST_018",
+    "timestamp": "2026-12-11 22:13:20",
+    "amount": 2245.16,
+    "merchant_category": "Online Retail",
+    "city": "Bengaluru",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN098",
+    "customer_id": "CUST_021",
+    "timestamp": "2026-12-09 22:02:29",
+    "amount": 903.28,
+    "merchant_category": "Grocery",
+    "city": "Pune",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN099",
+    "customer_id": "CUST_021",
+    "timestamp": "2026-12-10 13:09:00",
+    "amount": 1938.77,
+    "merchant_category": "Online Retail",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN100",
+    "customer_id": "CUST_005",
+    "timestamp": "2026-12-09 12:56:21",
+    "amount": 684.21,
+    "merchant_category": "Fuel",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN101",
+    "customer_id": "CUST_023",
+    "timestamp": "2026-12-08 11:38:08",
+    "amount": 874.44,
+    "merchant_category": "Travel",
+    "city": "Bengaluru",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN102",
+    "customer_id": "CUST_012",
+    "timestamp": "2026-12-12 03:05:02",
+    "amount": 653.43,
+    "merchant_category": "Dining",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN103",
+    "customer_id": "CUST_002",
+    "timestamp": "2026-12-08 21:24:32",
+    "amount": 1648.2,
+    "merchant_category": "Fuel",
+    "city": "Delhi",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN104",
+    "customer_id": "CUST_005",
+    "timestamp": "2026-12-09 19:44:15",
+    "amount": 629.25,
+    "merchant_category": "Grocery",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN105",
+    "customer_id": "CUST_004",
+    "timestamp": "2026-12-10 18:41:43",
+    "amount": 1879.31,
+    "merchant_category": "Fuel",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN106",
+    "customer_id": "CUST_010",
+    "timestamp": "2026-12-10 12:12:51",
+    "amount": 2227.61,
+    "merchant_category": "Dining",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN107",
+    "customer_id": "CUST_016",
+    "timestamp": "2026-12-11 00:16:35",
+    "amount": 2443.53,
+    "merchant_category": "Dining",
+    "city": "Pune",
+    "home_city": "Pune"
+  },
+  {
+    "txn_id": "TXN108",
+    "customer_id": "CUST_022",
+    "timestamp": "2026-12-10 12:43:29",
+    "amount": 2089.33,
+    "merchant_category": "Travel",
+    "city": "Pune",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN109",
+    "customer_id": "CUST_013",
+    "timestamp": "2026-12-10 00:24:24",
+    "amount": 2307.72,
+    "merchant_category": "Travel",
+    "city": "Bengaluru",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN110",
+    "customer_id": "CUST_002",
+    "timestamp": "2026-12-12 13:51:39",
+    "amount": 1103.61,
+    "merchant_category": "Online Retail",
+    "city": "Mumbai",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN111",
+    "customer_id": "CUST_003",
+    "timestamp": "2026-12-12 20:31:00",
+    "amount": 1881.08,
+    "merchant_category": "Dining",
+    "city": "Hyderabad",
+    "home_city": "Pune"
+  },
+  {
+    "txn_id": "TXN112",
+    "customer_id": "CUST_023",
+    "timestamp": "2026-12-07 20:32:50",
+    "amount": 333.15,
+    "merchant_category": "Dining",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN113",
+    "customer_id": "CUST_023",
+    "timestamp": "2026-12-12 10:47:05",
+    "amount": 1661.0,
+    "merchant_category": "Online Retail",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN114",
+    "customer_id": "CUST_021",
+    "timestamp": "2026-12-11 09:44:00",
+    "amount": 244.68,
+    "merchant_category": "Pharmacy",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN115",
+    "customer_id": "CUST_001",
+    "timestamp": "2026-12-10 03:10:37",
+    "amount": 1284.49,
+    "merchant_category": "Grocery",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN116",
+    "customer_id": "CUST_023",
+    "timestamp": "2026-12-11 03:26:07",
+    "amount": 312.46,
+    "merchant_category": "Online Retail",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN117",
+    "customer_id": "CUST_008",
+    "timestamp": "2026-12-11 08:31:19",
+    "amount": 785.26,
+    "merchant_category": "Online Retail",
+    "city": "Hyderabad",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN118",
+    "customer_id": "CUST_005",
+    "timestamp": "2026-12-08 02:22:45",
+    "amount": 1797.67,
+    "merchant_category": "Dining",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN119",
+    "customer_id": "CUST_019",
+    "timestamp": "2026-12-12 18:23:35",
+    "amount": 916.31,
+    "merchant_category": "Pharmacy",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN120",
+    "customer_id": "CUST_023",
+    "timestamp": "2026-12-07 13:39:12",
+    "amount": 1159.78,
+    "merchant_category": "Electronics",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN121",
+    "customer_id": "CUST_024",
+    "timestamp": "2026-12-09 00:41:31",
+    "amount": 1730.05,
+    "merchant_category": "Grocery",
+    "city": "Hyderabad",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN122",
+    "customer_id": "CUST_015",
+    "timestamp": "2026-12-11 15:31:34",
+    "amount": 2432.17,
+    "merchant_category": "Electronics",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN123",
+    "customer_id": "CUST_024",
+    "timestamp": "2026-12-08 01:29:33",
+    "amount": 2214.98,
+    "merchant_category": "Dining",
+    "city": "Hyderabad",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN124",
+    "customer_id": "CUST_015",
+    "timestamp": "2026-12-07 08:31:25",
+    "amount": 288.43,
+    "merchant_category": "Electronics",
+    "city": "Bengaluru",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN125",
+    "customer_id": "CUST_007",
+    "timestamp": "2026-12-08 19:08:13",
+    "amount": 1000.47,
+    "merchant_category": "Travel",
+    "city": "Hyderabad",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN126",
+    "customer_id": "CUST_007",
+    "timestamp": "2026-12-08 00:46:32",
+    "amount": 1517.99,
+    "merchant_category": "Grocery",
+    "city": "Hyderabad",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN127",
+    "customer_id": "CUST_018",
+    "timestamp": "2026-12-09 09:41:00",
+    "amount": 417.94,
+    "merchant_category": "Grocery",
+    "city": "Bengaluru",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN128",
+    "customer_id": "CUST_023",
+    "timestamp": "2026-12-08 08:25:07",
+    "amount": 1508.12,
+    "merchant_category": "Online Retail",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN129",
+    "customer_id": "CUST_004",
+    "timestamp": "2026-12-07 21:20:32",
+    "amount": 2407.44,
+    "merchant_category": "Online Retail",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN130",
+    "customer_id": "CUST_001",
+    "timestamp": "2026-12-12 20:48:39",
+    "amount": 1842.15,
+    "merchant_category": "Grocery",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN131",
+    "customer_id": "CUST_018",
+    "timestamp": "2026-12-08 09:10:15",
+    "amount": 17491.33,
+    "merchant_category": "Fuel",
+    "city": "Bengaluru",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN132",
+    "customer_id": "CUST_012",
+    "timestamp": "2026-12-11 21:41:39",
+    "amount": 1957.44,
+    "merchant_category": "Travel",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN133",
+    "customer_id": "CUST_021",
+    "timestamp": "2026-12-09 20:42:47",
+    "amount": 385.53,
+    "merchant_category": "Fuel",
+    "city": "Delhi",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN134",
+    "customer_id": "CUST_023",
+    "timestamp": "2026-12-12 17:16:33",
+    "amount": 22939.37,
+    "merchant_category": "Fuel",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN135",
+    "customer_id": "CUST_004",
+    "timestamp": "2026-12-10 17:48:34",
+    "amount": 1846.17,
+    "merchant_category": "Online Retail",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN136",
+    "customer_id": "CUST_007",
+    "timestamp": "2026-12-07 01:41:10",
+    "amount": 1694.08,
+    "merchant_category": "Electronics",
+    "city": "Delhi",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN137",
+    "customer_id": "CUST_017",
+    "timestamp": "2026-12-08 09:43:01",
+    "amount": 683.63,
+    "merchant_category": "Travel",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN138",
+    "customer_id": "CUST_023",
+    "timestamp": "2026-12-11 22:58:11",
+    "amount": 2023.53,
+    "merchant_category": "Fuel",
+    "city": "Chennai",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN139",
+    "customer_id": "CUST_001",
+    "timestamp": "2026-12-12 19:04:23",
+    "amount": 1557.74,
+    "merchant_category": "Grocery",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN140",
+    "customer_id": "CUST_013",
+    "timestamp": "2026-12-08 11:24:21",
+    "amount": 22763.94,
+    "merchant_category": "Pharmacy",
+    "city": "Bengaluru",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN141",
+    "customer_id": "CUST_025",
+    "timestamp": "2026-12-09 09:42:24",
+    "amount": 354.13,
+    "merchant_category": "Fuel",
+    "city": "Pune",
+    "home_city": "Pune"
+  },
+  {
+    "txn_id": "TXN142",
+    "customer_id": "CUST_023",
+    "timestamp": "2026-12-09 20:55:54",
+    "amount": 1030.1,
+    "merchant_category": "Dining",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN143",
+    "customer_id": "CUST_006",
+    "timestamp": "2026-12-12 10:02:34",
+    "amount": 1534.92,
+    "merchant_category": "Travel",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN144",
+    "customer_id": "CUST_018",
+    "timestamp": "2026-12-08 00:18:01",
+    "amount": 986.27,
+    "merchant_category": "Grocery",
+    "city": "Bengaluru",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN145",
+    "customer_id": "CUST_024",
+    "timestamp": "2026-12-07 04:29:47",
+    "amount": 19420.79,
+    "merchant_category": "Travel",
+    "city": "Hyderabad",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN146",
+    "customer_id": "CUST_009",
+    "timestamp": "2026-12-11 03:44:38",
+    "amount": 1870.4,
+    "merchant_category": "Online Retail",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN147",
+    "customer_id": "CUST_019",
+    "timestamp": "2026-12-10 02:25:11",
+    "amount": 651.42,
+    "merchant_category": "Fuel",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN148",
+    "customer_id": "CUST_021",
+    "timestamp": "2026-12-09 18:08:31",
+    "amount": 971.96,
+    "merchant_category": "Travel",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN149",
+    "customer_id": "CUST_002",
+    "timestamp": "2026-12-08 10:58:09",
+    "amount": 28677.15,
+    "merchant_category": "Grocery",
+    "city": "Hyderabad",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN150",
+    "customer_id": "CUST_015",
+    "timestamp": "2026-12-09 21:44:50",
+    "amount": 1296.88,
+    "merchant_category": "Dining",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN151",
+    "customer_id": "CUST_014",
+    "timestamp": "2026-12-07 12:23:36",
+    "amount": 1819.52,
+    "merchant_category": "Electronics",
+    "city": "Bengaluru",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN152",
+    "customer_id": "CUST_012",
+    "timestamp": "2026-12-07 18:57:17",
+    "amount": 1905.18,
+    "merchant_category": "Grocery",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN153",
+    "customer_id": "CUST_001",
+    "timestamp": "2026-12-09 17:58:05",
+    "amount": 1603.46,
+    "merchant_category": "Electronics",
+    "city": "Mumbai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN154",
+    "customer_id": "CUST_024",
+    "timestamp": "2026-12-10 17:01:02",
+    "amount": 38771.59,
+    "merchant_category": "Travel",
+    "city": "Hyderabad",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN155",
+    "customer_id": "CUST_008",
+    "timestamp": "2026-12-07 09:19:29",
+    "amount": 1764.53,
+    "merchant_category": "Travel",
+    "city": "Hyderabad",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN156",
+    "customer_id": "CUST_011",
+    "timestamp": "2026-12-11 20:11:55",
+    "amount": 1534.3,
+    "merchant_category": "Dining",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN157",
+    "customer_id": "CUST_004",
+    "timestamp": "2026-12-11 14:00:58",
+    "amount": 2083.92,
+    "merchant_category": "Dining",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN158",
+    "customer_id": "CUST_013",
+    "timestamp": "2026-12-10 09:29:35",
+    "amount": 633.78,
+    "merchant_category": "Fuel",
+    "city": "Bengaluru",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN159",
+    "customer_id": "CUST_010",
+    "timestamp": "2026-12-12 13:55:27",
+    "amount": 1591.92,
+    "merchant_category": "Online Retail",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN160",
+    "customer_id": "CUST_005",
+    "timestamp": "2026-12-11 03:17:27",
+    "amount": 20037.26,
+    "merchant_category": "Electronics",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN161",
+    "customer_id": "CUST_022",
+    "timestamp": "2026-12-07 14:44:19",
+    "amount": 1499.7,
+    "merchant_category": "Fuel",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN162",
+    "customer_id": "CUST_010",
+    "timestamp": "2026-12-08 17:23:52",
+    "amount": 1391.76,
+    "merchant_category": "Dining",
+    "city": "Hyderabad",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN163",
+    "customer_id": "CUST_001",
+    "timestamp": "2026-12-12 09:31:47",
+    "amount": 785.24,
+    "merchant_category": "Fuel",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN164",
+    "customer_id": "CUST_018",
+    "timestamp": "2026-12-10 11:32:33",
+    "amount": 2260.58,
+    "merchant_category": "Grocery",
+    "city": "Bengaluru",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN165",
+    "customer_id": "CUST_010",
+    "timestamp": "2026-12-11 16:04:31",
+    "amount": 2281.36,
+    "merchant_category": "Dining",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN166",
+    "customer_id": "CUST_010",
+    "timestamp": "2026-12-10 22:24:09",
+    "amount": 1350.38,
+    "merchant_category": "Electronics",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN167",
+    "customer_id": "CUST_013",
+    "timestamp": "2026-12-11 17:40:50",
+    "amount": 296.62,
+    "merchant_category": "Pharmacy",
+    "city": "Bengaluru",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN168",
+    "customer_id": "CUST_018",
+    "timestamp": "2026-12-08 21:41:05",
+    "amount": 1534.83,
+    "merchant_category": "Pharmacy",
+    "city": "Bengaluru",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN169",
+    "customer_id": "CUST_024",
+    "timestamp": "2026-12-11 10:00:04",
+    "amount": 932.66,
+    "merchant_category": "Grocery",
+    "city": "Hyderabad",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN170",
+    "customer_id": "CUST_023",
+    "timestamp": "2026-12-11 18:21:48",
+    "amount": 2067.81,
+    "merchant_category": "Grocery",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN171",
+    "customer_id": "CUST_014",
+    "timestamp": "2026-12-07 17:23:54",
+    "amount": 467.69,
+    "merchant_category": "Online Retail",
+    "city": "Bengaluru",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN172",
+    "customer_id": "CUST_019",
+    "timestamp": "2026-12-11 09:22:33",
+    "amount": 2185.23,
+    "merchant_category": "Online Retail",
+    "city": "Bengaluru",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN173",
+    "customer_id": "CUST_005",
+    "timestamp": "2026-12-08 08:25:24",
+    "amount": 1001.37,
+    "merchant_category": "Grocery",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN174",
+    "customer_id": "CUST_002",
+    "timestamp": "2026-12-08 15:35:29",
+    "amount": 2212.83,
+    "merchant_category": "Travel",
+    "city": "Hyderabad",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN175",
+    "customer_id": "CUST_022",
+    "timestamp": "2026-12-08 18:28:49",
+    "amount": 627.83,
+    "merchant_category": "Dining",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN176",
+    "customer_id": "CUST_004",
+    "timestamp": "2026-12-12 10:21:41",
+    "amount": 2418.55,
+    "merchant_category": "Grocery",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN177",
+    "customer_id": "CUST_019",
+    "timestamp": "2026-12-12 21:55:50",
+    "amount": 1405.75,
+    "merchant_category": "Grocery",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN178",
+    "customer_id": "CUST_023",
+    "timestamp": "2026-12-12 14:16:44",
+    "amount": 26286.31,
+    "merchant_category": "Fuel",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN179",
+    "customer_id": "CUST_001",
+    "timestamp": "2026-12-11 22:08:01",
+    "amount": 1717.05,
+    "merchant_category": "Fuel",
+    "city": "Hyderabad",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN180",
+    "customer_id": "CUST_020",
+    "timestamp": "2026-12-09 20:15:55",
+    "amount": 1821.26,
+    "merchant_category": "Grocery",
+    "city": "Bengaluru",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN181",
+    "customer_id": "CUST_010",
+    "timestamp": "2026-12-12 04:10:25",
+    "amount": 873.12,
+    "merchant_category": "Online Retail",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN182",
+    "customer_id": "CUST_013",
+    "timestamp": "2026-12-12 00:43:02",
+    "amount": 1973.14,
+    "merchant_category": "Electronics",
+    "city": "Bengaluru",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN183",
+    "customer_id": "CUST_019",
+    "timestamp": "2026-12-07 20:25:54",
+    "amount": 1105.82,
+    "merchant_category": "Electronics",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN184",
+    "customer_id": "CUST_006",
+    "timestamp": "2026-12-11 11:44:51",
+    "amount": 202.83,
+    "merchant_category": "Pharmacy",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN185",
+    "customer_id": "CUST_024",
+    "timestamp": "2026-12-12 02:06:14",
+    "amount": 1903.37,
+    "merchant_category": "Online Retail",
+    "city": "Hyderabad",
+    "home_city": "Hyderabad"
+  },
+  {
+    "txn_id": "TXN186",
+    "customer_id": "CUST_016",
+    "timestamp": "2026-12-09 12:59:59",
+    "amount": 1504.62,
+    "merchant_category": "Grocery",
+    "city": "Pune",
+    "home_city": "Pune"
+  },
+  {
+    "txn_id": "TXN187",
+    "customer_id": "CUST_011",
+    "timestamp": "2026-12-07 08:36:43",
+    "amount": 1907.59,
+    "merchant_category": "Electronics",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN188",
+    "customer_id": "CUST_017",
+    "timestamp": "2026-12-11 21:18:44",
+    "amount": 2313.83,
+    "merchant_category": "Pharmacy",
+    "city": "Bengaluru",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN189",
+    "customer_id": "CUST_005",
+    "timestamp": "2026-12-09 17:29:23",
+    "amount": 1894.16,
+    "merchant_category": "Electronics",
+    "city": "Delhi",
+    "home_city": "Delhi"
+  },
+  {
+    "txn_id": "TXN190",
+    "customer_id": "CUST_021",
+    "timestamp": "2026-12-08 12:22:05",
+    "amount": 2155.7,
+    "merchant_category": "Pharmacy",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN191",
+    "customer_id": "CUST_020",
+    "timestamp": "2026-12-12 15:47:57",
+    "amount": 35069.17,
+    "merchant_category": "Electronics",
+    "city": "Bengaluru",
+    "home_city": "Bengaluru"
+  },
+  {
+    "txn_id": "TXN192",
+    "customer_id": "CUST_001",
+    "timestamp": "2026-12-08 03:33:29",
+    "amount": 832.76,
+    "merchant_category": "Electronics",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN193",
+    "customer_id": "CUST_025",
+    "timestamp": "2026-12-11 14:15:02",
+    "amount": 1489.37,
+    "merchant_category": "Dining",
+    "city": "Pune",
+    "home_city": "Pune"
+  },
+  {
+    "txn_id": "TXN194",
+    "customer_id": "CUST_025",
+    "timestamp": "2026-12-11 14:44:52",
+    "amount": 814.83,
+    "merchant_category": "Pharmacy",
+    "city": "Pune",
+    "home_city": "Pune"
+  },
+  {
+    "txn_id": "TXN195",
+    "customer_id": "CUST_009",
+    "timestamp": "2026-12-12 08:51:14",
+    "amount": 725.63,
+    "merchant_category": "Online Retail",
+    "city": "Bengaluru",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN196",
+    "customer_id": "CUST_SINGLE",
+    "timestamp": "2026-12-07 14:30:00",
+    "amount": 5000.0,
+    "merchant_category": "Electronics",
+    "city": "Chennai",
+    "home_city": "Chennai"
+  },
+  {
+    "txn_id": "TXN197",
+    "customer_id": "CUST_EXACT",
+    "timestamp": "2026-12-07 10:00:00",
+    "amount": 1000.0,
+    "merchant_category": "Grocery",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN198",
+    "customer_id": "CUST_EXACT",
+    "timestamp": "2026-12-07 11:00:00",
+    "amount": 1000.0,
+    "merchant_category": "Grocery",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN199",
+    "customer_id": "CUST_EXACT",
+    "timestamp": "2026-12-07 12:00:00",
+    "amount": 1000.0,
+    "merchant_category": "Grocery",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  },
+  {
+    "txn_id": "TXN200",
+    "customer_id": "CUST_EXACT",
+    "timestamp": "2026-12-07 13:00:00",
+    "amount": 5000.0,
+    "merchant_category": "Grocery",
+    "city": "Mumbai",
+    "home_city": "Mumbai"
+  }
+]
